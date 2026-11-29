@@ -1,2 +1,2 @@
-# Detecting-Crop-Anamoly-Science-Fair
+# Detecting-Crop-Anomaly-Science-Fair
 This is our Science Fair project for 2026-2027. 
