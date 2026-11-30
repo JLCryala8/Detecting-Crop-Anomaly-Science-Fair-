@@ -43,7 +43,7 @@ void setup() {
 
   digitalWrite(TRIG_PIN, LOW);
 
-  delay(1000);
+  delay(500);
 
   Serial.println("Arduino is connected!");
   Serial.println("Serial communication is working.");
@@ -103,7 +103,7 @@ void setup() {
 void loop() {
 
   Serial.println("Hello from Neil, Jacksonthegoat and Jack");
-  delay(1000);
+  delay(500);
 
   unsigned long currentMillis = millis();
 
