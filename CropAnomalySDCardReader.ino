@@ -17,7 +17,7 @@ const int SD_CS_PIN = 10;
 // =====================================
 
 const unsigned long INTERVAL = 500;
-const unsigned long TIMEOUT = 30000;
+const unsigned long TIMEOUT = 300000;
 
 const char* FILE_NAME = "distance.csv";
 
