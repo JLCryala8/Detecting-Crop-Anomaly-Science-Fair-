@@ -11,10 +11,13 @@ from PIL import Image
 filtered_list = []
 new_list = []
 
+file_name = input("Enter the name of the CSV file (without extension): ")
+
 # Loading the 1st sheet of the Excel file
-df = pd.read_csv(r"C:\Users\Neil Kotia\OneDrive\Science Fair 2026-27\Science Fair 2026 Testing Dataset.csv")
+df = pd.read_csv(rf"C:\Users\Neil Kotia\OneDrive\Science Fair 2026-27\{file_name}.csv")
 # r"C:\Users\YourName\Downloads\sales_data.csv"
 # Science Fair 2026 Testing Dataset
+#DISTANCE_4_130cm
 
 drone_height = int(input("Enter the height of the drone (in cm): "))
 intervals = int(input("Enter the number of intervals: "))
