@@ -14,10 +14,10 @@ new_list = []
 file_name = input("Enter the name of the CSV file (without extension): ")
 
 # Loading the 1st sheet of the Excel file
-df = pd.read_csv(rf"C:\Users\Neil Kotia\OneDrive\Science Fair 2026-27\{file_name}.csv")
+df = pd.read_csv(rf"C:\Users\Neil Kotia\OneDrive - Corona-Norco Unified School District\Mech Renders\{file_name}.csv")
 # r"C:\Users\YourName\Downloads\sales_data.csv"
+# rf"C:\Users\Neil Kotia\OneDrive\Science Fair 2026-27\{file_name}.csv"
 # Science Fair 2026 Testing Dataset
-#DISTANCE_4_130cm
 
 drone_height = int(input("Enter the height of the drone (in cm): "))
 intervals = int(input("Enter the number of intervals: "))
@@ -30,7 +30,7 @@ for i in range(intervals):
     filtered_list = df.loc[df["Time (ms)"].between(interval_beginning, interval_end), "Distance (cm)"]
 
     # Adding to the list by subtracting the filtered distances from the drone height
-    new_list.extend((drone_height - filtered_list).tolist())
+    new_list.extend((round(drone_height - filtered_list, 2)).tolist())
     print()
 
 print("\nFiltered List:")
